@@ -21,11 +21,12 @@ DEBUG = os.environ.get('DJANGO_DEBUG', 'False' if IS_VERCEL else 'True').lower()
 
 ALLOWED_HOSTS = os.environ.get(
     'DJANGO_ALLOWED_HOSTS',
-    '127.0.0.1,localhost,.vercel.app,.now.sh'
+    '127.0.0.1,localhost,.vercel.app,.now.sh,.pythonanywhere.com'
 ).split(',')
 
 CSRF_TRUSTED_ORIGINS = [
     'https://*.vercel.app',
+    'https://*.pythonanywhere.com',
     'http://127.0.0.1:8000',
     'http://localhost:8000',
 ]
