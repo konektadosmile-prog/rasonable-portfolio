@@ -70,8 +70,8 @@ class SiteProfile(models.Model):
         )
     )
 
-    phone = models.CharField(max_length=40, default='09811825635')
-    email = models.EmailField(default='renantnaysay@gmail.com')
+    phone = models.CharField(max_length=40, default='09772182752')
+    email = models.EmailField(default='konektadosmile@gmail.com')
 
     facebook_url = models.URLField(blank=True, default='https://facebook.com/')
     instagram_url = models.URLField(blank=True, default='https://instagram.com/')

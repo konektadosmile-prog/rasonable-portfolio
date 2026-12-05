@@ -55,8 +55,8 @@ class Command(BaseCommand):
                     "My goal is to finish my studies with purpose, grow my craft in design and web "
                     "development, and build a meaningful future grounded in continuous learning."
                 ),
-                'phone': '09811825635',
-                'email': 'renantnaysay@gmail.com',
+                'phone': '09772182752',
+                'email': 'konektadosmile@gmail.com',
                 'facebook_url': 'https://facebook.com/',
                 'instagram_url': 'https://instagram.com/',
                 'github_url': 'https://github.com/',
@@ -250,7 +250,7 @@ class Command(BaseCommand):
 
         User = get_user_model()
         if not User.objects.filter(username='admin').exists():
-            User.objects.create_superuser('admin', 'renantnaysay@gmail.com', 'admin12345')
+            User.objects.create_superuser('admin', 'konektadosmile@gmail.com', 'admin12345')
             self.stdout.write(self.style.SUCCESS('Default admin created (username: admin / pass: admin12345).'))
         else:
             self.stdout.write('Superuser "admin" already exists.')
