@@ -1,0 +1,64 @@
+<footer class="site-footer">
+    <div class="container">
+        <div class="footer-top">
+            <div class="footer-brand">
+                <a href="#home" class="brand-logo brand-logo--light">
+                    <span class="monogram-box monogram-box--light">{{ profile.monogram|default:"EPR" }}</span>
+                    <span class="brand-text">
+                        <span class="brand-name">{{ profile.full_name|default:"Eldredge Prescie Lobaton Rasonable" }}</span>
+                        <span class="brand-sub">Personal Portfolio</span>
+                    </span>
+                </a>
+                <p class="footer-tagline">
+                    A student, learner, and explorer — crafting meaningful steps toward knowledge, creativity, and the future.
+                </p>
+            </div>
+
+            <div class="footer-links-col">
+                <h3 class="footer-col-title">Navigation</h3>
+                <ul class="footer-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About Me</a></li>
+                    <li><a href="#hobbies">Hobbies</a></li>
+                    <li><a href="#toolkit">Toolkit</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links-col">
+                <h3 class="footer-col-title">Direct Contact</h3>
+                <ul class="footer-links">
+                    <li>
+                        <a href="mailto:{{ profile.email|default:'renantnaysay@gmail.com' }}">
+                            <i data-lucide="mail"></i>
+                            <span>{{ profile.email|default:"renantnaysay@gmail.com" }}</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="tel:{{ profile.phone|default:'09811825635' }}">
+                            <i data-lucide="phone"></i>
+                            <span>{{ profile.phone|default:"09811825635" }}</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/admin/" class="footer-admin-link">
+                            <i data-lucide="shield-check"></i>
+                            <span>Admin Dashboard</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p class="copyright">
+                &copy; {% now "Y" %} {{ profile.full_name|default:"Eldredge Prescie Lobaton Rasonable" }}. All rights reserved.
+            </p>
+            <a href="#home" class="back-to-top" aria-label="Back to top">
+                <span>Back to top</span>
+                <i data-lucide="arrow-up"></i>
+            </a>
+        </div>
+    </div>
+</footer>

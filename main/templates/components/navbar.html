@@ -1,0 +1,63 @@
+<header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+        <a href="#home" class="brand-logo" aria-label="Eldredge Prescie Portfolio Home">
+            <span class="monogram-box">{{ profile.monogram|default:"EPR" }}</span>
+            <span class="brand-text">
+                <span class="brand-name">{{ profile.short_name|default:"Eldredge Prescie" }}</span>
+                <span class="brand-sub">Portfolio</span>
+            </span>
+        </a>
+
+        <nav class="desktop-nav" aria-label="Primary Navigation">
+            <ul class="nav-list">
+                <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+                <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+                <li><a href="#hobbies" class="nav-link" data-section="hobbies">Hobbies</a></li>
+                <li><a href="#toolkit" class="nav-link" data-section="toolkit">Toolkit</a></li>
+                <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+                <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+            </ul>
+        </nav>
+
+        <div class="header-actions">
+            <a href="#contact" class="btn btn-nav-cta">
+                <span>Let's Talk</span>
+                <i data-lucide="arrow-up-right"></i>
+            </a>
+            <button
+                type="button"
+                class="mobile-toggle"
+                id="mobileMenuToggle"
+                aria-label="Toggle navigation menu"
+                aria-expanded="false"
+                aria-controls="mobileNavDrawer"
+            >
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+        </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav-drawer" id="mobileNavDrawer" aria-hidden="true">
+        <nav class="mobile-nav-inner" aria-label="Mobile Navigation">
+            <ul class="mobile-nav-list">
+                <li><a href="#home" class="mobile-nav-link" data-section="home"><span class="nav-idx">00</span> Home</a></li>
+                <li><a href="#about" class="mobile-nav-link" data-section="about"><span class="nav-idx">01</span> About</a></li>
+                <li><a href="#hobbies" class="mobile-nav-link" data-section="hobbies"><span class="nav-idx">02</span> Hobbies</a></li>
+                <li><a href="#toolkit" class="mobile-nav-link" data-section="toolkit"><span class="nav-idx">03</span> Toolkit</a></li>
+                <li><a href="#projects" class="mobile-nav-link" data-section="projects"><span class="nav-idx">04</span> Projects</a></li>
+                <li><a href="#contact" class="mobile-nav-link" data-section="contact"><span class="nav-idx">05</span> Contact</a></li>
+            </ul>
+            <div class="mobile-nav-footer">
+                <a href="mailto:{{ profile.email|default:'renantnaysay@gmail.com' }}" class="mobile-contact-pill">
+                    <i data-lucide="mail"></i> {{ profile.email|default:"renantnaysay@gmail.com" }}
+                </a>
+                <a href="tel:{{ profile.phone|default:'09811825635' }}" class="mobile-contact-pill">
+                    <i data-lucide="phone"></i> {{ profile.phone|default:"09811825635" }}
+                </a>
+            </div>
+        </nav>
+    </div>
+</header>
